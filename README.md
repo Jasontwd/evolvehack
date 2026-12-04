@@ -191,3 +191,5 @@ Issues and pull requests are welcome, especially from other Hadean owners: fault
 ## Disclaimer
 
 This is an independent project. It is not affiliated with, endorsed by or supported by Evolve Skateboards, Flipsky or the VESC Project. Product names are trademarks of their respective owners and are used only to describe compatibility.
+
+**Working on lithium batteries is high risk.** A sound knowledge of electronics and battery technology is the best way forward, and you take this project on entirely at your own risk. Always keep a fire extinguisher on hand in case something goes wrong, and work near an open door so you can get the board outside quickly if you need to.
