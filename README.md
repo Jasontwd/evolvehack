@@ -70,7 +70,7 @@ The power switch lead and its JST connector were real faults too, and worth chec
 | BMS | Bluetooth smart BMS, common port | Separate, replaceable board in the battery bay. Model to be confirmed |
 | Cell interconnects | Series links bridged at the cell tabs | Pack current no longer depends on the PCB's internal traces |
 | Power switch | Illuminated metal push button | Mounted in the controller enclosure |
-| Controller enclosure | 3D-printed two-part case with gasket | Bolts to the rear of the deck. Print files to be added |
+| Controller enclosure | 3D-printed two-part case with gasket | Bolts to the rear of the deck. [Print files](3d-printing/README.md) |
 | Main leads | 12 AWG silicone wire | Pack to controller |
 | Configuration | [VESC Tool](https://vesc-project.com/vesc_tool) | Free, open source |
 
@@ -118,6 +118,16 @@ The FSESC6.7 Plus sits in a 3D-printed two-part enclosure at the rear of the dec
 |---|---|---|
 | ![Rear of the board with enclosure and motors](images/rear-drive-overview.jpg) | ![3D-printed controller enclosure with power button](images/esc-enclosure-top.jpg) | ![Enclosure side view with gasket and main leads](images/esc-enclosure-side.jpg) |
 
+### 3D printing files
+
+STEP files for every printed part on the board are in the [3D printing page](3d-printing/README.md):
+
+- [Controller enclosure, bottom mount](3d-printing/vesc-enclosure-bottom-mount.step) (PETG or ASA)
+- [Controller enclosure, top lid with skid](3d-printing/vesc-enclosure-top-lid-skidder.step) (PETG or ASA)
+- [Motor pulley, HTD 5M 15T, 8 mm keyed](3d-printing/motor-pulley-htd5m-15t-8mm-keyed.step) (Formlabs Tough 2000)
+- [Truck bushing, 24 mm upper cone](3d-printing/truck-bushing-24mm-upper-cone.step) (TPU)
+- [Truck bushing, 24 mm lower barrel](3d-printing/truck-bushing-24mm-lower-barrel.step) (TPU)
+
 ### VESC setup so far
 
 - Connected to VESC Tool on Android over Bluetooth
@@ -152,7 +162,8 @@ A full bill of materials with part numbers, suppliers and prices will be added o
 - [ ] Bill of materials with part numbers and costs
 - [ ] Wiring diagram: pack, BMS, ESC, motors, charge port
 - [ ] Motor phase and hall sensor wiring for the Glide 6374 motors
-- [ ] Enclosure print files (STL / STEP) and print settings
+- [x] Print files (STEP) for the enclosure, motor pulley and truck bushings
+- [ ] Print settings for each part
 - [ ] VESC Tool motor detection results and configuration files
 - [ ] Throttle curve and current limit tuning
 - [ ] Ride testing and range figures
