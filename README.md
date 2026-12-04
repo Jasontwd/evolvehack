@@ -150,7 +150,7 @@ The FSESC6.7 Plus case is labelled with its pinouts, which makes wiring far easi
 | Switch | F-, NO, B+, GND, 5V | Power button |
 | USB1 / USB2 | Micro USB | VESC Tool, one port per motor side |
 
-**Where to buy:** the main electronic parts for this build can be bought from the Flipsky online shop: [theflipsky.com](https://theflipsky.com/).
+**Where to buy:** the main electronic parts for this build can be bought from the Flipsky online shop: [flipsky.net](https://flipsky.net/).
 
 A full bill of materials with part numbers, suppliers and prices will be added once the build is finalised.
 
