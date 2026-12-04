@@ -112,11 +112,11 @@ With the series links bridged, all 12 groups sit within about 10 mV of each othe
 
 ### Controller enclosure
 
-The FSESC6.7 Plus sits in a 3D-printed two-part enclosure at the rear of the deck, with a gasket between the halves and the power button in the end face. Motor phase leads exit underneath in braided sleeving.
+The FSESC6.7 Plus sits in a 3D-printed two-part enclosure at the rear of the deck, with the power button in the end face and skid ribs on the lid. Motor phase leads run to the motors in braided sleeving, and the main pack lead joins the controller through a connector under the deck.
 
-| Rear drive | Enclosure | Side |
+| Rear drive | Enclosure | Main power connector |
 |---|---|---|
-| ![Rear of the board with enclosure and motors](images/rear-drive-overview.jpg) | ![3D-printed controller enclosure with power button](images/esc-enclosure-top.jpg) | ![Enclosure side view with gasket and main leads](images/esc-enclosure-side.jpg) |
+| ![Rear drive with motors, belt and enclosure](images/rear-drive-overview.jpg) | ![3D-printed controller enclosure lid with skid ribs](images/esc-enclosure-top.jpg) | ![Main power connector under the deck](images/main-power-connector.jpg) |
 
 ### 3D printing files
 
