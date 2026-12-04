@@ -112,6 +112,17 @@ With the series links bridged, all 12 groups sit within about 10 mV of each othe
 
 **Known issue:** the BMS has 13 cell channels and the pack is 12S, so the app shows a phantom cell 13 at about 0.23 V. Cell count and pack capacity still need setting correctly in the BMS (see Roadmap).
 
+### Apps
+
+Two phone apps cover everything on this build:
+
+| App | What it's for | Get it |
+|---|---|---|
+| Overkill Solar | Battery meter for the BMS over Bluetooth: pack voltage, charge level, current, temperatures, each cell group's voltage, and all BMS settings | [iPhone / iPad](https://apps.apple.com/us/app/overkill-solar/id6444233824) · [Android](https://play.google.com/store/apps/details?id=com.marchingband.overkillsolar) |
+| VESC Tool | Motor controller setup, tuning and live ride data | [iPhone / iPad](https://apps.apple.com/us/app/vesc-tool/id1605488891) · [Android](https://play.google.com/store/apps/details?id=vedder.vesctool) · [Desktop](https://vesc-project.com/vesc_tool) |
+
+The Overkill Solar app is free. The VESC Tool mobile apps are paid, and the app version needs to match the controller's firmware or it runs in limited mode.
+
 ### Controller enclosure
 
 The FSESC6.7 Plus sits in a 3D-printed two-part enclosure at the rear of the deck, with the power button in the end face and skid ribs on the lid. Motor phase leads run to the motors in braided sleeving, and the main pack lead joins the controller through a connector under the deck.
