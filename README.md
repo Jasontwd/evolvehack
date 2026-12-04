@@ -1,4 +1,6 @@
-# evolvehack
+<h1>evolvehack <a href="https://www.formtech.co.nz"><img src="images/formtech-logo.png" alt="Formtech" height="36" align="right"></a></h1>
+
+A project by [Formtech](https://www.formtech.co.nz), New Zealand 3D printing services and equipment: [www.formtech.co.nz](https://www.formtech.co.nz)
 
 **Open-source Flipsky / VESC conversion for the Evolve Hadean electric skateboard.**
 
@@ -147,6 +149,8 @@ The FSESC6.7 Plus case is labelled with its pinouts, which makes wiring far easi
 | CAN | 5V, CH, CL, GND | CAN bus accessories, such as a BMS |
 | Switch | F-, NO, B+, GND, 5V | Power button |
 | USB1 / USB2 | Micro USB | VESC Tool, one port per motor side |
+
+**Where to buy:** the main electronic parts for this build can be bought from the Flipsky online shop: [theflipsky.com](https://theflipsky.com/).
 
 A full bill of materials with part numbers, suppliers and prices will be added once the build is finalised.
 
