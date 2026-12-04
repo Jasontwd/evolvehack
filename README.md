@@ -70,7 +70,7 @@ The power switch lead and its JST connector were real faults too, and worth chec
 | BMS | Bluetooth smart BMS, common port | Separate, replaceable board in the battery bay. Model to be confirmed |
 | Cell interconnects | Series links bridged at the cell tabs | Pack current no longer depends on the PCB's internal traces |
 | Power switch | Illuminated metal push button | Mounted in the controller enclosure |
-| Controller enclosure | 3D-printed two-part case with gasket | Bolts to the rear of the deck. [Print files](3d-printing/README.md) |
+| Controller enclosure | 3D-printed two-part case | Bolts to the rear of the deck. [Print files](3d-printing/README.md) |
 | Main leads | 12 AWG silicone wire | Pack to controller |
 | Configuration | [VESC Tool](https://vesc-project.com/vesc_tool) | Free, open source |
 

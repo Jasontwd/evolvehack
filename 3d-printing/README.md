@@ -16,7 +16,7 @@ Back to the [main project page](../README.md).
 
 ## Controller enclosure
 
-Two-part case for the Flipsky Dual FSESC6.7 Plus, bolted to the rear of the deck. The bottom mount carries the controller and the top lid doubles as a skid plate. The power button fits in the end face of the lid, and a gasket sits between the two halves.
+Two-part case for the Flipsky Dual FSESC6.7 Plus, bolted to the rear of the deck. The bottom mount carries the controller and the top lid doubles as a skid plate. The power button fits in the end face of the lid.
 
 ![3D-printed controller enclosure on the board](../images/esc-enclosure-top.jpg)
 
